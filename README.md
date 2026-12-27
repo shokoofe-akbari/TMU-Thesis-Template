@@ -1,120 +1,74 @@
-# قالب LaTeX پایان‌نامه و رساله دانشگاه تربیت مدرس
+# Tarbiat Modares University LaTeX Thesis Template
 
 [![LaTeX build](https://github.com/shokoofe-akbari/TMU-Thesis-Template/actions/workflows/latex.yml/badge.svg)](https://github.com/shokoofe-akbari/TMU-Thesis-Template/actions/workflows/latex.yml)
 [![Latest release](https://img.shields.io/github/v/release/shokoofe-akbari/TMU-Thesis-Template?label=release)](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases/latest)
 
-قالب مستقل نگارش پایان‌نامه کارشناسی ارشد و رساله دکتری دانشکده علوم ریاضی دانشگاه تربیت مدرس، با پشتیبانی از فارسی، فرمول‌های ریاضی، قضیه و اثبات، الگوریتم، کد منبع، جدول، شکل، واژه‌نامه، نمایه و دو شیوه مدیریت منابع.
+[راهنمای فارسی](README.fa.md)
+
+**Start writing your mathematics thesis in Persian, without building the LaTeX structure from scratch.** This student-maintained template provides independent MSc and PhD projects for the Faculty of Mathematical Sciences at Tarbiat Modares University. It includes Persian and English front matter, sample chapters, mathematical notation, figures and tables, and two bibliography workflows.
 
 > [!IMPORTANT]
-> این مخزن یک ویرایش فنی و دانشجویی است. پیش از تحویل نهایی، انطباق نسخه مورد استفاده با مقررات جاری دانشگاه بررسی شود.
+> This is a technical, student-maintained edition, not an official university release. Before submission, verify the current requirements with your faculty and university.
 
-## دانلود مستقل هر مقطع
+## Choose a template
 
-| مقطع | بسته مستقل | فایل اصلی |
-|---|---|---|
-| کارشناسی ارشد | [دانلود ZIP ارشد](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases/latest/download/TMU-Thesis-MSc.zip) | `Mas_Thesis_TMU.tex` |
-| دکتری | [دانلود ZIP دکتری](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases/latest/download/TMU-Thesis-PhD.zip) | `PhD_Thesis_TMU.tex` |
+| Degree | Standalone ZIP | Main document | Example PDF |
+| --- | --- | --- | --- |
+| MSc | [Download MSc](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases/latest/download/TMU-Thesis-MSc.zip) | `Mas_Thesis_TMU.tex` | [Preview](MSc/Mas_Thesis_TMU.pdf) |
+| PhD | [Download PhD](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases/latest/download/TMU-Thesis-PhD.zip) | `PhD_Thesis_TMU.tex` | [Preview](PhD/PhD_Thesis_TMU.pdf) |
 
-هر بسته همه فایل‌های لازم، از جمله فونت‌های قابل‌بازتوزیع، تصاویر قالب، فایل کلاس، نمونه فصل‌ها و اسکریپت ساخت را در خود دارد. صفحه [Releases](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases) شامل نسخه‌های تاریخ‌دار و فایل کنترل صحت `SHA256SUMS.txt` است.
+Each ZIP contains a self-contained template with its own fonts, class, sample chapters, images and build tools. Use the [Releases page](https://github.com/shokoofe-akbari/TMU-Thesis-Template/releases) for versioned downloads and `SHA256SUMS.txt`.
 
-## امکانات
+## Build your first PDF
 
-- دو قالب کاملاً مستقل برای `MSc` و `PhD`؛
-- پردازش فارسی با `XeLaTeX` و فونت‌های محلی داخل هر پوشه؛
-- محیط‌های استاندارد تعریف، قضیه، لم، گزاره، نتیجه، مثال و اثبات؛
-- نمونه منسجم نگارش ریاضی از صورت‌بندی مدل تا تحلیل و نتایج عددی؛
-- دستگاه معادلات، بردار و ماتریس، الگوریتم شبه‌کد و قطعه‌کد Python؛
-- جدول‌های حرفه‌ای و چندصفحه‌ای، زیرشکل، صفحه افقی، پیوست، واژه‌نامه و نمایه؛
-- فایل Word چهارصفحه‌ای مستقل برای تحویل پایان‌نامه‌های ریاضی؛
-- کتاب‌نامه مبتنی بر `References.bib` و `Biber`؛
-- کتاب‌نامه دستی به‌عنوان انتخاب جایگزین؛
-- کنترل خودکار خطا، هشدار، ارجاع ناقص و مشکلات صفحه‌بندی؛
-- ساخت و آزمون خودکار هر دو مقطع و هر دو حالت منابع در GitHub Actions؛
-- Release خودکار با دو ZIP جداگانه.
+Install a complete TeX Live 2024 (or later) distribution with XeLaTeX, latexmk, makeindex and Biber available on your PATH. Extract the ZIP for your degree and open a terminal in the extracted template directory.
 
-## شروع سریع در ویندوز
-
-پس از دانلود و استخراج بسته مربوط به مقطع، در همان پوشه اجرا شود:
+**Windows (PowerShell):**
 
 ```powershell
 .\build.ps1
 ```
 
-یا فایل زیر اجرا شود:
+Alternatively run `build.cmd`.
 
-```text
-build.cmd
+**Linux or macOS:**
+
+```bash
+bash build.sh
 ```
 
-خروجی در کنار فایل اصلی ساخته می‌شود. پیش‌نیاز پیشنهادی، نصب کامل `TeX Live 2024` یا جدیدتر و در دسترس‌بودن فرمان‌های `xelatex`، `latexmk`، `makeindex` و `biber` است.
+The expected result is `Mas_Thesis_TMU.pdf` or `PhD_Thesis_TMU.pdf` beside the main document. The build scripts check for compilation failures and unresolved warnings. On Overleaf, upload the degree-specific ZIP as a new project, select **XeLaTeX** as the compiler, and set the degree's main document as the Main document.
 
-## استفاده در Overleaf
+Start by editing the Persian and English information in `Attributes/`, then the abstracts and chapters in `Contents/`. Keep figures in `Figures/` and bibliography/glossary files in `Conductors/`. See the [Persian getting-started guide](docs/getting-started.md) and [repository structure](docs/repository-structure.md).
 
-1. بسته ZIP مقطع مورد نظر از بخش Releases دریافت شود.
-2. در Overleaf گزینه `New Project` و سپس `Upload Project` انتخاب شود.
-3. کامپایلر پروژه روی `XeLaTeX` قرار گیرد.
-4. فایل اصلی مقطع به‌عنوان `Main document` انتخاب شود.
+## What is included?
 
-جزئیات کامل در [راهنمای شروع](docs/getting-started.md) آمده است.
+- Theorem, definition, lemma, proposition, corollary, example and proof environments.
+- Equations, vectors, matrices, algorithms and Python code examples.
+- Figures, subfigures, multi-page tables, landscape pages, appendices, glossary and index.
+- Independent four-page Word submission forms for both degrees; see the [format notes](docs/official-format-1403.md).
+- Automated builds for both degrees and both bibliography modes in [GitHub Actions](https://github.com/shokoofe-akbari/TMU-Thesis-Template/actions/workflows/latex.yml).
 
-ترتیب صفحات، تنظیم چکیده و فهرست، درج PDF تأیید استادان، تاریخ دفاع و فایل Word چهارصفحه‌ای در [راهنمای انطباق با شیوه‌نامه دانشگاه](docs/official-format-1403.md) ثبت شده است.
+## Bibliography
 
-## انتخاب شیوه منابع
-
-حالت پیش‌فرض در ابتدای فایل اصلی چنین است:
+The default mode in the main document is:
 
 ```tex
 \providecommand{\TMUBibliographyMode}{bib}
 ```
 
-در این حالت، منابع از `Conductors/References.bib` خوانده می‌شوند. برای کتاب‌نامه دستی، مقدار `bib` به `manual` تغییر می‌کند و منابع از `Conductors/References.tex` خوانده می‌شوند. دستور ارجاع در متن در هر دو حالت یکسان است:
+This uses `Conductors/References.bib` with Biber. Change `bib` to `manual` to use `Conductors/References.tex` instead. Cite with `\cite{reference-key}` in either mode. The [bibliography guide](docs/bibliography.md) includes Persian and English examples.
 
-```tex
-\cite{reference-key}
-```
+## Preview
 
-[راهنمای کامل منابع](docs/bibliography.md) نمونه‌های فارسی و انگلیسی هر دو روش را توضیح می‌دهد.
+![Sample chapter with mathematical notation](docs/screenshots/chapter-sample.png)
 
-## ساختار مخزن
+![Sample table and case study](docs/screenshots/case-study-sample.png)
 
-```text
-TMU-Thesis-Template/
-├── MSc/                  # قالب مستقل کارشناسی ارشد
-├── PhD/                  # قالب مستقل دکتری
-├── docs/                 # راهنماها و پیش‌نمایش‌ها
-├── licenses/             # مجوز فونت‌های همراه قالب
-├── scripts/              # ساخت بسته‌های Release
-├── .github/              # CI، Release و فرم‌های Issue
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── LICENSE
-└── THIRD_PARTY_NOTICES.md
-```
+## Credits and contributions
 
-شرح هر پوشه در [ساختار مخزن](docs/repository-structure.md) ثبت شده است.
+The technical update was maintained by **Shokoofeh Akbari**. The original template authors' credits remain in the source files; see [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## پیش‌نمایش
+Please use the repository's Bug report form for reproducible problems. Do not include personal thesis information, signatures or student numbers in reports. When modifying shared LaTeX source, test both degree templates and both bibliography modes; changes to official forms or university marks need a separate PR with an official source. See [Contributing](CONTRIBUTING.md) and [Troubleshooting](docs/troubleshooting.md).
 
-![نمونه فصل تحلیلی و فرمول‌نویسی](docs/screenshots/chapter-sample.png)
-
-![نمونه جدول و مطالعه موردی](docs/screenshots/case-study-sample.png)
-
-
-
-## اعتبار و نگه‌داری
-
-ویرایش و به‌روزرسانی فنی این نسخه توسط **شکوفه اکبری**، دانشجوی دکتری ریاضی و دبیر انجمن علمی دانشجویی ریاضی کاربردی 1404-1405 دانشگاه تربیت مدرس، انجام شده است.
-
-نام و اعتبار تهیه‌کنندگان اولیه قالب در فایل‌های منبع حفظ شده و جزئیات در [اعلان اشخاص ثالث](THIRD_PARTY_NOTICES.md) آمده است.
-
-## مشارکت و گزارش اشکال
-
-- برای خطای قابل‌بازتولید از فرم `Bug report` در بخش Issues استفاده شود.
-- تغییر در فرم‌ها، نشان‌ها یا بخش‌های اداری دانشگاه باید در یک Pull Request مستقل و همراه با مستند رسمی ارائه شود.
-- قبل از ارسال تغییر، هر دو حالت منابع با `build.ps1` یا CI آزمون شوند.
-
-جزئیات در [CONTRIBUTING.md](CONTRIBUTING.md) و [راهنمای رفع اشکال](docs/troubleshooting.md) موجود است.
-
-## مجوز و دارایی‌های جانبی
-
-این مخزن ترکیبی از کد و مستندات جدید، قالب اولیه، فونت‌های دارای مجوز مستقل و دارایی‌های دانشگاهی است. فایل [LICENSE](LICENSE) دامنه مجوز هر بخش و [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) منشأ و مجوز فونت‌ها و اجزای جانبی را مشخص می‌کند.
+The template, original assets, bundled fonts and university materials have distinct licensing terms. Consult [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before redistribution.
